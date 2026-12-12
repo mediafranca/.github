@@ -1,0 +1,33 @@
+name: Error reproducible
+description: Algo funciona de manera distinta a la prevista.
+title: "Bug: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Gracias por describir el problema sin incluir secretos ni datos personales.
+  - type: textarea
+    id: observed
+    attributes:
+      label: Qué ocurrió
+      description: Incluye el mensaje exacto y el efecto visible.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Qué esperabas
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Cómo reproducirlo
+      description: Pasos mínimos, versión o SHA y entorno.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidencia adicional
+      description: Registros, captura o repositorio mínimo; retira credenciales y datos privados.

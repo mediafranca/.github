@@ -1,0 +1,24 @@
+name: Propuesta
+description: Una mejora de comportamiento, interfaz o documentación.
+title: "Propuesta: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: situation
+    attributes:
+      label: Situación
+      description: Qué necesidad existe y para quién.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Cambio propuesto
+      description: Describe el resultado, no sólo una implementación.
+    validations:
+      required: true
+  - type: textarea
+    id: tradeoffs
+    attributes:
+      label: Costos y alternativas
+      description: Qué se vuelve más complejo, incompatible o difícil de mantener.
